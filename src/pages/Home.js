@@ -1,6 +1,6 @@
 import React, { useState } from "react";
 import { Link } from "react-router-dom";
-import logo from "../assets/logo.jpg"; // Ensure this logo exists inside src/assets folder
+//import logo from "../assets/logo.jpg"; // Ensure this logo exists inside src/assets folder
 import step1Image from '../assets/step1-icon (2).png'; // Importing the image
 import step2Image from '../assets/step2-icon (2).png'; // Importing the image
 import step3Image from '../assets/step3-icon (2).png'; // Importing the image
