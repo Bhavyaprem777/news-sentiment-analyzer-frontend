@@ -3,6 +3,7 @@
 A full-stack NLP web application that analyzes news articles and text inputs to classify sentiment polarity, extract weighted key phrases, and visualize insights through interactive charts and analysis history.
 
 🔗 **Live Frontend Demo:** [news-sentiment-analyzer-frontend.vercel.app](https://news-sentiment-analyzer-frontend.vercel.app/)  
+⚙️ **Backend Repository:** [news-sentiment-analyzer-backend](https://github.com/Bhavyaprem777/news-sentiment-analyzer-backend)
 🎥 **Video Walkthrough:** [Watch Demo on Google Drive](https://drive.google.com/file/d/1GaCzZ-UQ-wYyz3iQ67thYXcKaFsy4v9h/view)
 
 ---
